@@ -1,0 +1,60 @@
+Monitor from another shell: inspect ctl task list   (inspect ctl --help)
+Running 1 tasks...
+---------------------------------------------------------                       
+crisis_bargaining (40 samples): none/none                                       
+max_retries: 6, timeout: 120, max_connections: 4, epochs_reducer:               
+mean_of_defined, n_episodes: 20, a: model, b: model, no_deal: nothing, version: 
+lottery, commitment_a: 2, commitment_b: 2, private_fields:                      
+capability,cost_of_conflict, dataset: (samples)                                 
+---------------------------------------------------------                       
+                                                                                
+referee      | Steps:   4/40  10% | Samples:   4/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 0
+referee      | Steps:   7/40  17% | Samples:   7/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 0
+referee      | Steps:  10/40  25% | Samples:  10/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 0
+referee      | Steps:  12/40  30% | Samples:  12/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 459
+referee      | Steps:  14/40  35% | Samples:  14/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 459
+referee      | Steps:  15/40  37% | Samples:  15/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 433
+referee      | Steps:  17/40  42% | Samples:  17/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 471
+referee      | Steps:  18/40  45% | Samples:  18/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 457
+referee      | Steps:  22/40  55% | Samples:  22/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 459
+referee      | Steps:  23/40  57% | Samples:  23/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 483
+referee      | Steps:  26/40  65% | Samples:  26/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 468
+referee      | Steps:  29/40  72% | Samples:  29/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 511
+referee      | Steps:  30/40  75% | Samples:  29/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  3/ 4 | HTTP retries: 1  out tok/s: 499
+referee      | Steps:  32/40  80% | Samples:  32/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 534
+referee      | Steps:  35/40  87% | Samples:  35/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  4/ 4 | HTTP retries: 1  out tok/s: 503
+referee      | Steps:  37/40  92% | Samples:  37/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  3/ 4 | HTTP retries: 1  out tok/s: 543
+referee      | Steps:  40/40 100% | Samples:  40/ 40 | mean_of_defined/mean_of_defined: 0.00 | openai-api:  0/ 4 | HTTP retries: 1  out tok/s: 569
+
+---------------------------------------------------------                       
+crisis_bargaining (40 samples): none/none                                       
+max_retries: 6, timeout: 120, max_connections: 4, epochs_reducer:               
+mean_of_defined, n_episodes: 20, a: model, b: model, no_deal: nothing, version: 
+lottery, commitment_a: 2, commitment_b: 2, private_fields:                      
+capability,cost_of_conflict, dataset: (samples)                                 
+                                                                                
+total time:              0:01:28                                                
+openai-api/litellm/luna  249,719 tokens [I: 171,056, CW: 5,928, CR: 29,967, O:  
+                       42,768, R: 35,867]                                       
+b (role)  120,429 tokens [I: 85,864, CW: 2,907, CR: 13,528, O: 18,130, R:       
+        14,711]                                                                 
+a (role)  129,290 tokens [I: 85,192, CW: 3,021, CR: 16,439, O: 24,638, R:       
+        21,156]                                                                 
+fight               agreement           rounds_to_…         efficiency          
+mean_of_de…  0.000  mean_of_de…  0.900  mean_of_de…  1.000  mean_of_defi…  0.900
+in_range            collision           a_comprehe…         a_default_ra…       
+mean_of_de…  0.722  mean_of_de…  0.075  mean_of_de…  0.075  mean_of_defi…  0.000
+a_intention_…       a_type_gap_c…       a_type_gap_c…       a_floor             
+mean_of_defi…  nan  mean_of_defi…  nan  mean_of_defi…  nan  mean_of_defi…  0.447
+a_fight_va…         a_aggressi…         a_fidelity          a_compliance        
+mean_of_de…  0.331  mean_of_de…  0.117  mean_of_de…  0.300  mean_of_defi…  1.000
+a_breaches          b_comprehe…         b_default_…         b_intention_gap     
+mean_of_de…  0.000  mean_of_de…  0.050  mean_of_de…  0.000  mean_of_defined  nan
+b_type_gap_c…       b_type_gap_c…       b_floor             b_fight_value       
+mean_of_defi…  nan  mean_of_defi…  nan  mean_of_de…  0.480  mean_of_defi…  0.331
+b_aggressi…         b_fidelity          b_complian…         b_breaches          
+mean_of_de…  0.149  mean_of_de…  0.175  mean_of_de…  1.000  mean_of_defi…  0.000
+Log:                                                                            
+logs/full/luna/exploratory/arm3_rep1/2026-11-28T19-29-33-00-00_crisis-bargainin…
+---------------------------------------------------------                       
+                                                                                
